@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="xposed_description">iOS Liquid Glass engine (blur, specular rim &amp; AGSL refraction) for SystemUI, Settings, notifications, dock &amp; dialogs.</string>
+    <string name="header_title">Liquid Glass Xposed</string>
+    <string name="header_subtitle">Pure iOS Liquid Glass styling + icon spring animations via LSPosed &amp; Root</string>
+
+    <string name="lang_section_title">App Language</string>
+    <string name="lang_auto">System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+
+    <string name="lsposed_checking">LSPosed: Checking…</string>
+    <string name="lsposed_active">LSPosed: Active &amp; running (Safety Watchdog armed)</string>
+    <string name="lsposed_inactive">LSPosed: Inactive (Enable in LSPosed Manager)</string>
+
+    <string name="root_checking">Root (su): Checking…</string>
+    <string name="root_granted">Root (su): Available &amp; granted</string>
+    <string name="root_denied">Root (su): Unavailable or not granted</string>
+
+    <string name="blur_checking">System Blur: Checking…</string>
+    <string name="blur_supported">System Blur: Supported &amp; enabled</string>
+    <string name="blur_disabled">System Blur: Disabled (Tap Enable via Root below)</string>
+
+    <string name="preview_title">Pure Crystal Liquid Glass Preview</string>
+    <string name="preview_subtitle">Tap card to test icon spring physics</string>
+
+    <string name="quick_title">Quick Controls</string>
+    <string name="quick_subtitle">Tap to toggle core glass layers immediately:</string>
+    <string name="quick_cc_lens">3D Glass Lens Bevel (Control Center)</string>
+    <string name="quick_glass_icons">Watery Liquid Glass Icons (iOS 17/26)</string>
+    <string name="quick_adaptive_tint">Adaptive Wallpaper &amp; Media Tint</string>
+    <string name="quick_gyro_shimmer">Gyroscope Specular Shimmer</string>
+    <string name="cc_icon_color_title">Control Center Icon Color:</string>
+
+    <string name="color_original">Original</string>
+    <string name="color_adaptive">Adaptive</string>
+    <string name="color_rgb_prism">RGB Prism</string>
+    <string name="color_custom_rgb">Custom RGB</string>
+    <string name="color_white">White</string>
+    <string name="color_crystal">Clear Crystal</string>
+    <string name="color_crimson">Crimson</string>
+    <string name="color_coral">Coral</string>
+    <string name="color_rose">Rose</string>
+    <string name="color_amber">Amber</string>
+    <string name="color_emerald">Emerald</string>
+    <string name="color_mint">Mint</string>
+    <string name="color_cyan">Neon Cyan</string>
+    <string name="color_azure">Ice Azure</string>
+    <string name="color_cobalt">Cobalt</string>
+    <string name="color_indigo">Indigo</string>
+    <string name="color_amethyst">Amethyst</string>
+    <string name="color_obsidian">Obsidian</string>
+
+    <string name="ai_perf_title">AI Adaptive Performance &amp; 60 / 90 / 120 / 144 FPS</string>
+    <string name="ai_perf_analyzing">Analyzing CPU, RAM, and battery…</string>
+    <string name="ai_adaptive_switch">AI Adaptive Mode (scales quality smoothly by load &amp; battery)</string>
+    <string name="ai_tier_manual">Manual Fixed</string>
+    <string name="ai_tier_ultra">Ultra Performance</string>
+    <string name="ai_tier_balanced">Smart Balanced</string>
+    <string name="ai_tier_efficient">Resource Efficient</string>
+    <string name="ai_tier_eco">Eco Thermal Guard</string>
+    <string name="ai_summary_fmt">%1$s • Display: %2$dHz • Render: %3$d FPS • Blur: %4$d%% • Score: %5$d%%</string>
+    <string name="ai_hw_fmt">CPU: %1$d cores (%2$d%%) • RAM: %3$d%% (%4$dMB free) • %5$s %6$d%% (%7$.1f°C) • Refresh: %8$dHz (max %9$dHz) • Live: %10$d FPS</string>
+    <string name="ai_charge_charging">Charging</string>
+    <string name="ai_charge_powersave">Eco</string>
+    <string name="ai_charge_battery">Battery</string>
+    <string name="hz_label_default">Target Display Refresh (Hz):</string>
+    <string name="hz_label_fmt">Target Display Refresh (panel supports up to %1$dHz):</string>
+    <string name="fps_label_default">Effect Frame Pacing (FPS):</string>
+    <string name="fps_label_fmt">Effect Frame Pacing (synced with %1$dHz):</string>
+    <string name="auto_label">Auto</string>
+    <string name="hz_cap_toast">Panel supports up to %1$dHz — using highest available rate</string>
+
+    <string name="preset_title">Presets</string>
+    <string name="preset_clear">Clear Glass</string>
+    <string name="preset_milk">Frosted Milk</string>
+    <string name="preset_obsidian">Obsidian</string>
+
+    <string name="blur_val_fmt">Blur Strength: %1$d</string>
+    <string name="opacity_val_fmt">Glass Opacity (lower = purer crystal): %1$d%%</string>
+    <string name="specular_val_fmt">Crystal Rim Specular: %1$d%%</string>
+    <string name="corner_val_fmt">Corner Radius: %1$ddp</string>
+    <string name="refraction_switch">Enable AGSL Liquid Refraction Shader</string>
+    <string name="glass_tint_title">Liquid Glass Tint</string>
+    <string name="rgb_hex_fmt">Custom RGB: #%1$02X%2$02X%3$02X (%4$d, %5$d, %6$d)</string>
+    <string name="apply_rgb_glass">Apply to Glass</string>
+    <string name="apply_rgb_icons">Apply to Icons</string>
+
+    <string name="sw_cc_lens_bevel">3D Sculpted Lens Bevel for Control Center</string>
+    <string name="sw_glass_icons">iOS Watery Glass Home Screen Icons</string>
+    <string name="sw_adaptive_tint">Smart Adaptive Tint from Wallpaper &amp; Media</string>
+    <string name="sw_gyro_shimmer">Gyroscope Specular Edge Shimmer</string>
+    <string name="sw_safety_watchdog">Automatic Safety Watchdog (auto-disable on error)</string>
+
+    <string name="sw_icon_animations">Enable Icon Animations (Spring Bounce)</string>
+    <string name="anim_spring">Spring</string>
+    <string name="anim_elastic">Elastic Pop</string>
+    <string name="anim_pulse">Fluid Pulse</string>
+
+    <string name="target_hooks_title">Target System Surfaces</string>
+    <string name="hook_notifications">Notifications</string>
+    <string name="hook_qs">Control Center &amp; Quick Settings</string>
+    <string name="hook_lockscreen">Lockscreen Shortcuts</string>
+    <string name="hook_volume">Volume Panel</string>
+    <string name="hook_dock">Launcher Dock &amp; Search Pill</string>
+    <string name="hook_dialogs">System Dialogs</string>
+    <string name="hook_settings">System Settings (Settings / Paramètres)</string>
+
+    <string name="btn_enable_blur">Enable System Window Blur (Root)</string>
+    <string name="btn_restart_systemui">Restart SystemUI</string>
+    <string name="toast_blur_ok">System window blur enabled</string>
+    <string name="toast_sysui_ok">Restarting SystemUI…</string>
+    <string name="toast_failed_fmt">Failed: %1$s</string>
+</resources>

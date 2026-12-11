@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass</string>
+    <string name="xposed_description">محرك الزجاج المائي iOS (ضبابية، بريق حواف وانكسار AGSL) لواجهة النظام، الإعدادات، الإشعارات، شريط Dock والنوافذ.</string>
+    <string name="header_title">Liquid Glass Xposed</string>
+    <string name="header_subtitle">نمط الزجاج المائي الصافي iOS + أنيميشن الأيقونات عبر LSPosed و Root</string>
+
+    <string name="lang_section_title">لغة التطبيق</string>
+    <string name="lang_auto">تلقائي</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+
+    <string name="lsposed_checking">LSPosed: جاري الفحص...</string>
+    <string name="lsposed_active">LSPosed: مفعل ويعمل بنجاح (حد الأمان نشط)</string>
+    <string name="lsposed_inactive">LSPosed: غير مفعل (قم بتفعيله من تطبيق LSPosed)</string>
+
+    <string name="root_checking">Root (su): جاري الفحص...</string>
+    <string name="root_granted">Root (su): متاح ومصرح له</string>
+    <string name="root_denied">Root (su): غير متاح أو لم يتم منحه</string>
+
+    <string name="blur_checking">System Blur: جاري الفحص...</string>
+    <string name="blur_supported">System Blur: مدعوم ومفعل</string>
+    <string name="blur_disabled">System Blur: معطل (اضغط زر التفعيل عبر Root)</string>
+
+    <string name="preview_title">معاينة الزجاج المائي الصافي</string>
+    <string name="preview_subtitle">اضغط على البطاقة لتجربة أنيميشن الأيقونات</string>
+
+    <string name="quick_title">تحكم سريع بالميزات</string>
+    <string name="quick_subtitle">اضغط لتفعيل أو إيقاف الإضافات الجديدة فوراً:</string>
+    <string name="quick_cc_lens">عدسة زجاجية 3D للوحة التحكم (Control Center)</string>
+    <string name="quick_glass_icons">أيقونات زجاجية مائية (نمط iOS 17/26)</string>
+    <string name="quick_adaptive_tint">تلوين ذكي من الخلفية</string>
+    <string name="quick_gyro_shimmer">بريق الجيروسكوب</string>
+    <string name="cc_icon_color_title">لون أيقونات لوحة التحكم (Control Center):</string>
+
+    <string name="color_original">أصلي</string>
+    <string name="color_adaptive">تلقائي</string>
+    <string name="color_rgb_prism">RGB متدرج</string>
+    <string name="color_custom_rgb">RGB مخصص</string>
+    <string name="color_white">أبيض</string>
+    <string name="color_crystal">بلور صافي</string>
+    <string name="color_crimson">قرمزي</string>
+    <string name="color_coral">مرجاني</string>
+    <string name="color_rose">وردي</string>
+    <string name="color_amber">ذهبي</string>
+    <string name="color_emerald">زمردي</string>
+    <string name="color_mint">نعناعي</string>
+    <string name="color_cyan">سماوي نيون</string>
+    <string name="color_azure">أزرق جليدي</string>
+    <string name="color_cobalt">كوبالت</string>
+    <string name="color_indigo">نيلي</string>
+    <string name="color_amethyst">أرجواني</string>
+    <string name="color_obsidian">داكن</string>
+
+    <string name="ai_perf_title">التكيف الذكي AI ودعم 60 / 90 / 120 / 144 FPS</string>
+    <string name="ai_perf_analyzing">جاري تحليل المعالج والرام والبطارية...</string>
+    <string name="ai_adaptive_switch">وضع التكيف الذاتي AI (يرفع ويخفض الجودة حسب الحمل والبطارية)</string>
+    <string name="ai_tier_manual">يدوي ثابت</string>
+    <string name="ai_tier_ultra">أداء فائق (Ultra)</string>
+    <string name="ai_tier_balanced">متوازن ذكي (Balanced)</string>
+    <string name="ai_tier_efficient">موفر موارد (Efficient)</string>
+    <string name="ai_tier_eco">حماية وتوفير أقصى (Eco)</string>
+    <string name="ai_summary_fmt">%1$s • الشاشة: %2$dHz • الرندر: %3$d FPS • الضبابية: %4$d%% • الجهاز: %5$d%%</string>
+    <string name="ai_hw_fmt">المعالج: %1$d أنوية (%2$d%%) • الرام: %3$d%% (%4$dMB متاح) • %5$s %6$d%% (%7$.1f°C) • التردد: %8$dHz (أقصى %9$dHz) • الفعلي: %10$d FPS</string>
+    <string name="ai_charge_charging">شحن</string>
+    <string name="ai_charge_powersave">توفير</string>
+    <string name="ai_charge_battery">بطارية</string>
+    <string name="hz_label_default">تردد الشاشة (Hz) — منفصل عن FPS:</string>
+    <string name="hz_label_fmt">تردد الشاشة المستهدف (شاشتك تدعم حتى %1$dHz):</string>
+    <string name="fps_label_default">معدل الإطارات وتنعيم المؤثرات (FPS):</string>
+    <string name="fps_label_fmt">معدل الإطارات للمؤثرات (يعمل بالتزامن مع تردد %1$dHz):</string>
+    <string name="auto_label">تلقائي</string>
+    <string name="hz_cap_toast">الشاشة تدعم حتى %1$dHz — سيتم استخدام أعلى تردد متاح</string>
+
+    <string name="preset_title">النمط الجاهز</string>
+    <string name="preset_clear">Clear Glass</string>
+    <string name="preset_milk">Frosted Milk</string>
+    <string name="preset_obsidian">Obsidian</string>
+
+    <string name="blur_val_fmt">قوة الضبابية (Blur): %1$d</string>
+    <string name="opacity_val_fmt">تعتيم الزجاج (أقل = بلور ساطع أنقى): %1$d%%</string>
+    <string name="specular_val_fmt">بريق الحواف الكريستالية: %1$d%%</string>
+    <string name="corner_val_fmt">استدارة الحواف: %1$ddp</string>
+    <string name="refraction_switch">تفعيل شادر الانكسار المائي (AGSL)</string>
+    <string name="glass_tint_title">لون الزجاج المائي</string>
+    <string name="rgb_hex_fmt">لون RGB مخصص: #%1$02X%2$02X%3$02X (%4$d, %5$d, %6$d)</string>
+    <string name="apply_rgb_glass">تطبيق على الزجاج</string>
+    <string name="apply_rgb_icons">تطبيق على الأيقونات</string>
+
+    <string name="sw_cc_lens_bevel">عدسة زجاجية 3D بحواف محفورة للوحة التحكم</string>
+    <string name="sw_glass_icons">أيقونات الشاشة الرئيسية بنمط زجاج مائي (iOS)</string>
+    <string name="sw_adaptive_tint">تلوين ذكي من الخلفية وغلاف الموسيقى</string>
+    <string name="sw_gyro_shimmer">لمعان انعكاسي للحواف مع حركة الهاتف (Gyroscope)</string>
+    <string name="sw_safety_watchdog">حد الأمان التلقائي (إيقاف آلي عند حدوث عطل)</string>
+
+    <string name="sw_icon_animations">تفعيل أنيميشن الأيقونات (Spring Bounce)</string>
+    <string name="anim_spring">Spring</string>
+    <string name="anim_elastic">Elastic Pop</string>
+    <string name="anim_pulse">Fluid Pulse</string>
+
+    <string name="target_hooks_title">عناصر النظام المستهدفة</string>
+    <string name="hook_notifications">الإشعارات (Notifications)</string>
+    <string name="hook_qs">لوحة التحكم السريع (Quick Settings)</string>
+    <string name="hook_lockscreen">أزرار شاشة القفل (Lockscreen)</string>
+    <string name="hook_volume">لوحة الصوت (Volume Panel)</string>
+    <string name="hook_dock">شريط Dock والبحث في اللانشر</string>
+    <string name="hook_dialogs">نوافذ النظام المنبثقة (Dialogs)</string>
+    <string name="hook_settings">تطبيق الإعدادات (Settings / Paramètres)</string>
+
+    <string name="btn_enable_blur">تفعيل ضبابية النظام عبر Root</string>
+    <string name="btn_restart_systemui">إعادة تشغيل واجهة النظام (Restart SystemUI)</string>
+    <string name="toast_blur_ok">تم تفعيل ضبابية النظام</string>
+    <string name="toast_sysui_ok">جاري إعادة تشغيل واجهة النظام...</string>
+    <string name="toast_failed_fmt">فشل: %1$s</string>
+</resources>

@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.log
+.env*
+!.env.example
